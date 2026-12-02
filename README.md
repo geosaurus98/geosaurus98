@@ -56,7 +56,6 @@ Clanker navigates an arena, identifies metal objects, sorts them and returns to 
 | [PLC Elevator Control](https://george-johnson.vercel.app/projects/plc-elevator) | Ladder Logic and Structured Text for call scheduling, floor tracking and door interlocks. |
 | [Arduino Robotic Arm](https://george-johnson.vercel.app/projects/robotic-arm) | Four-degree-of-freedom arm, inverse kinematics, servo interpolation and Bluetooth control. |
 | [Battleship — UC Fun Kit](https://github.com/geosaurus98/battleship-UCFK4) | Two-player embedded C game using infrared communication and a constrained LED matrix interface. |
-| [LoRa Farm Weather Station](https://github.com/geosaurus98/farm-weather-station) | Low-power STM32/LoRa architecture, CRC-protected telemetry, Python gateway and SQLite. **In progress:** gateway tested with simulated packets; hardware validation pending. |
 
 ## Software, data and machine learning
 
@@ -88,7 +87,6 @@ I also build applications that apply the same engineering principles to data, au
 
 ## Currently exploring
 
-- Low-power embedded systems and wireless sensor networks through the farm weather station.
 - Firmware architecture, automated testing and hardware–software integration.
 - Robotics, industrial automation and applied machine learning.
 
